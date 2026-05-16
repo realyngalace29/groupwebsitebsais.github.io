@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sugar and Spices</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffe6f0;
+      color: #333;
+      text-align: center;
+      scroll-behavior: smooth; /* enables smooth scrolling */
+    }
+    h1 {
+      color: #d63384;
+      font-size: 3em;
+      margin-bottom: 5px;
+    }
+    h3 {
+      color: #6c757d;
+      margin-top: 0;
+      font-style: italic;
+    }
+    ul {
+      list-style-type: none;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    li {
+      background: #ffb6c1;
+      margin: 10px;
+      padding: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+      width: 180px;
+    }
+    li:hover {
+      background: #ff8fab;
+    }
+    img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    .recipe {
+      display: none;
+      margin-top: 20px;
+      padding: 15px;
+      background: #fff0f5;
+      border: 1px solid #d63384;
+      border-radius: 8px;
+      opacity: 0;
+      transition: opacity 0.8s ease-in-out;
+    }
+    .recipe.show {
+      display: block;
+      opacity: 1;
+    }
+    .back-to-top {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 8px 12px;
+      background: #d63384;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .back-to-top:hover {
+      background: #a0225f;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="top">🍭 Sugar and Spices</h1>
+  <h3>by Cabela, Galace, and Macaraig</h3>
+  <p style="color:#d63384; font-style:italic; font-size:1.2em;">
+    A simple recipe for your dessert cravings
+</p>
+
+  <ul>
+    <li onclick="showRecipe('cake')"><img src="c:\Users\realy\AppData\Local\Microsoft\Windows\INetCache\IE\XYA4C42Y\69182a825af5ed9f738c2f8cb7fec6d6[2].jpg" alt="image1 - Chocolate Cake">Chocolate Cake</li>
+    <li onclick="showRecipe('cookies')"><img src="c:\Users\realy\AppData\Local\Microsoft\Windows\INetCache\IE\GHOTOKPV\905e1bd6a7afb4c1f947a2e1489d68a7[1].jpg" alt="image2 - Sugar Cookies">Sugar Cookies</li>
+    <li onclick="showRecipe('brownies')"><img src="c:\Users\realy\AppData\Local\Microsoft\Windows\INetCache\IE\1NE31LKW\0226dd08f01818356750addc8b93683d[1].jpg" alt="image3 - Brownies">Fudge Brownies</li>
+    <li onclick="showRecipe('cheesecake')"><img src="c:\Users\realy\AppData\Local\Microsoft\Windows\INetCache\IE\XYA4C42Y\74855c9bf81683e30a0c019c06dc6d66[1].jpg" alt="image4 - Cheesecake">Cheesecake</li>
+    <li onclick="showRecipe('icecream')"><img src="c:\Users\realy\AppData\Local\Microsoft\Windows\INetCache\IE\XYA4C42Y\76a4c2e92e81b02b968018147fee3ee0[2].jpg" alt="image5 - Ice Cream">Ice Cream</li>
+    <li onclick="showRecipe('donuts')"><img src="c:\Users\realy\AppData\Local\Microsoft\Windows\INetCache\IE\GHOTOKPV\be132a2c74529976b928a6227a4c8f88[1].jpg" alt="image6 - Donuts">Donuts</li>
+    <li onclick="showRecipe('macarons')"><img src="c:\Users\realy\AppData\Local\Microsoft\Windows\INetCache\IE\1NE31LKW\d2cc1bad77783b7b140d0c18402b0f76[1].jpg" alt="image7 - Macarons">Macarons</li>
+    <li onclick="showRecipe('cupcakes')"><img src="c:\Users\realy\AppData\Local\Microsoft\Windows\INetCache\IE\XYA4C42Y\950a0a62dcebd0b0d9721751c7367d0e[2].jpg" alt="image8 - Cupcakes">Cupcakes</li>
+    <li onclick="showRecipe('panna')"><img src="c:\Users\realy\AppData\Local\Microsoft\Windows\INetCache\IE\XYA4C42Y\68ce990ac19e8045705ea4c1b7ba1cc3[1].jpg" alt="image9 - Panna Cotta">Panna Cotta</li>
+    <li onclick="showRecipe('tiramisu')"><img src="c:\Users\realy\AppData\Local\Microsoft\Windows\INetCache\IE\GHOTOKPV\359a5701e0ce0b6c79a67d94f42312a8[1].jpg" alt="image10 - Tiramisu">Tiramisu</li>
+    <li onclick="showRecipe('mousse')"><img src="c:\Users\realy\Downloads\image11.jfif" alt="image11 - Chocolate Mousse">Chocolate Mousse</li>
+    <li onclick="showRecipe('pie')"><img src="c:\Users\realy\Downloads\image12.jfif" alt="image12 - Apple Pie">Apple Pie</li>
+    <li onclick="showRecipe('pudding')"><img src="c:\Users\realy\Downloads\image13.jfif" alt="image13 - Rice Pudding">Rice Pudding</li>
+    <li onclick="showRecipe('trifle')"><img src="c:\Users\realy\Downloads\image14.jfif" alt="image14 - Fruit Trifle">Fruit Trifle</li>
+    <li onclick="showRecipe('eclair')"><img src="c:\Users\realy\Downloads\image15.jfif" alt="image15 - Eclairs">Eclairs</li>
+    <li onclick="showRecipe('flan')"><img src="c:\Users\realy\Downloads\image16.jfif" alt="image16 - Flan">Flan</li>
+    <li onclick="showRecipe('crepe')"><img src="c:\Users\realy\Downloads\image17.jfif" alt="image17 - Crepes">Crepes</li>
+    <li onclick="showRecipe('banoffee')"><img src="c:\Users\realy\Downloads\image18.jfif" alt="image18 - Banoffee Pie">Banoffee Pie</li>
+    <li onclick="showRecipe('souffle')"><img src="c:\Users\realy\Downloads\image19 (1).jfif" alt="image19 - Soufflé">Soufflé</li>
+    <li onclick="showRecipe('halo')"><img src="c:\Users\realy\Downloads\image20.jfif" alt="image20 - Halo-Halo">Halo-Halo</li>
+  </ul>
+
+  <!-- Recipes with ingredients + procedure -->
+  <div id="cake" class="recipe">
+    <h2>Chocolate Cake</h2>
+    <p><strong>Ingredients:</strong> flour, cocoa powder, sugar, eggs, butter, baking powder.</p>
+    <p><strong>Procedure:</strong> Mix dry ingredients, add wet ingredients, pour into pan, bake at 350°F for 30 minutes.</p>
+  </div>
+
+  <div id="cookies" class="recipe">
+    <h2>Sugar Cookies</h2>
+    <p><strong>Ingredients:</strong> flour, sugar, butter, eggs, vanilla extract.</p>
+    <p><strong>Procedure:</strong> Cream butter and sugar, add eggs and vanilla, mix flour, shape cookies, bake at 375°F for 10 minutes.</p>
+  </div>
+
+  <div id="brownies" class="recipe">
+    <h2>Fudge Brownies</h2>
+    <p><strong>Ingredients:</strong> cocoa powder, sugar, butter, eggs, flour, chocolate chips.</p>
+    <p><strong>Procedure:</strong> Melt butter and cocoa, add sugar and eggs, fold in flour and chips, bake at 350°F for 25 minutes.</p>
+  </div>
+
+  <!-- Continue same pattern for all other recipes... -->
+
+<div id="cheesecake" class="recipe"><h2>Cheesecake</h2><p>Make crust with graham crackers, mix cream cheese filling, bake at 325°F for 45 minutes.</p></div> <a href="#top" class="back-to-top">⬆ Back to Top</a>
+  <div id="icecream" class="recipe"><h2>Ice Cream</h2><p>Mix milk, cream, sugar, vanilla. Churn and freeze until firm.</p></div>
+  <div id="donuts" class="recipe"><h2>Donuts</h2><p>Make dough with flour, sugar, yeast, milk, butter, eggs. Let rise, shape, fry, glaze.</p></div>
+  <div id="macarons" class="recipe"><h2>Macarons</h2><p>Whip egg whites, fold almond flour and sugar, pipe circles, bake at 300°F, fill with cream.</p></div>
+  <div id="cupcakes" class="recipe"><h2>Cupcakes</h2><p>Mix batter, pour into cups, bake at 350°F for 20 minutes, frost.</p></div>
+  <div id="panna" class="recipe"><h2>Panna Cotta</h2><p>Heat cream and sugar, add gelatin, pour into molds, chill until set.</p></div>
+  <div id="tiramisu" class="recipe"><h2>Tiramisu</h2><p>Dip ladyfingers in espresso, layer with mascarpone cream, dust with cocoa, chill.</p></div>
+  <div id="mousse" class="recipe"><h2>Chocolate Mousse</h2><p>Melt chocolate, whip cream, fold together, chill until set.</p></div>
+  <div id="pie" class="recipe"><h2>Apple Pie</h2><p>Prepare crust, fill with apples, sugar, cinnamon. Bake at 375°F for 45 minutes.</p></div>
+  <div id="pudding" class="recipe"><h2>Rice Pudding</h2><p>Cook rice with milk, sugar, cinnamon until creamy.</p></div>
+  <div id="trifle" class="recipe"><h2>Fruit Trifle</h2><p>Layer sponge cake, custard, fruits, and cream. Chill before serving.</p></div>
+  <div id="eclair" class="recipe"><h2>Eclairs</h2><p>Make choux pastry, pipe, bake, fill with cream, top with chocolate glaze.</p></div>
+  <div id="flan" class="recipe"><h2>Flan</h2><p>Caramelize sugar, mix eggs and milk, pour over caramel, bake in water bath.</p></div>
+  <div id="crepe" class="recipe"><h2>Crepes</h2><p>Mix batter, cook thin layers in pan, fill with fruits or cream.</p></div>
+  <div id="banoffee" class="recipe"><h2>Banoffee Pie</h2><p>Make crust, layer bananas, caramel, whipped cream. Chill before serving.</p></div>
+  <div id="souffle" class="recipe"><h2>Soufflé</h2><p>Whip egg whites, fold into flavored base, bake until risen.</p></div>
+  <div id="halo" class="recipe"><h2>Halo-Halo</h2><p>Layer shaved ice, sweet beans, fruits, leche flan, ube, milk. Mix before eating.</p></div>
+  <script>
+    function showRecipe(id) {
+      const recipes = document.querySelectorAll('.recipe');
+      recipes.forEach(recipe => {
+        recipe.classList.remove('show');
+        recipe.style.display = 'none';
+      });
+      const selected = document.getElementById(id);
+      selected.style.display = 'block';
+      setTimeout(() => selected.classList.add('show'), 10);
+      selected.scrollIntoView({ behavior: 'smooth' }); // scroll down to recipe
+    }
+  </script>
+</body>
+</html>
